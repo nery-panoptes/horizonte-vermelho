@@ -1,0 +1,76 @@
+{
+  "meta": {
+    "title": "Horizonte Vermelho",
+    "adminUid": "ADMIN_UID",
+    "questionBankVersion": "2.1.0",
+    "createdAt": 0,
+    "privacy": "ephemeral"
+  },
+  "control": {
+    "phase": "SETUP",
+    "subphase": null,
+    "status": "paused",
+    "branch": null,
+    "startedAt": null,
+    "durationMs": 0,
+    "remainingMs": 0,
+    "timeAdjustmentsMs": 0,
+    "stateVersion": 1,
+    "contactArmed": false,
+    "pause": {
+      "reason": "Aguardando início",
+      "pausedAt": 0,
+      "pausedBy": "ADMIN_UID"
+    }
+  },
+  "resources": {
+    "oxygen": 100,
+    "energy": 100,
+    "biohabitat": 100,
+    "hull": 100,
+    "contamination": 0,
+    "shield": 0
+  },
+  "sectors": {
+    "life_support": {
+      "leaderUid": null,
+      "leaderName": null,
+      "connected": false,
+      "integrity": 100,
+      "missionId": null,
+      "progress": 0
+    },
+    "energy": {
+      "leaderUid": null,
+      "leaderName": null,
+      "connected": false,
+      "integrity": 100,
+      "missionId": null,
+      "progress": 0
+    },
+    "biohabitat": {
+      "leaderUid": null,
+      "leaderName": null,
+      "connected": false,
+      "integrity": 100,
+      "missionId": null,
+      "progress": 0
+    },
+    "communications": {
+      "leaderUid": null,
+      "leaderName": null,
+      "connected": false,
+      "integrity": 100,
+      "missionId": null,
+      "progress": 0
+    }
+  },
+  "participants": {},
+  "assignments": {},
+  "responses": {},
+  "votes": {},
+  "events": {},
+  "statistics": {},
+  "checkpoints": {}
+}
+

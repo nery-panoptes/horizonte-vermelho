@@ -1,0 +1,49 @@
+name: Relatar um problema
+description: Registre um erro técnico ou visual sem incluir credenciais ou dados pessoais.
+title: "[Erro]: "
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Não publique credenciais, dados de participantes ou detalhes de vulnerabilidades. Para segurança, use a orientação de SECURITY.md.
+  - type: dropdown
+    id: surface
+    attributes:
+      label: Superfície afetada
+      options:
+        - Estação/TV
+        - Controle administrativo
+        - Terminal de Suporte à Vida
+        - Terminal de Energia
+        - Terminal de Biohabitat
+        - Terminal de Comunicação e Navegação
+        - Firebase/sincronização
+        - Banco de questões
+        - Outro
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: O que aconteceu?
+      description: Descreva o comportamento observado e o comportamento esperado.
+    validations:
+      required: true
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Como reproduzir?
+      description: Informe fase, setor, aparelho e passos mínimos.
+    validations:
+      required: true
+  - type: input
+    id: browser
+    attributes:
+      label: Aparelho e navegador
+      placeholder: "Exemplo: iPhone 13, Safari"
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Evidências sem dados pessoais
+      description: Arraste capturas ou informe mensagens de erro sem credenciais.

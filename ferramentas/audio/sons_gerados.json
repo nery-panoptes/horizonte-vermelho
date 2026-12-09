@@ -1,0 +1,185 @@
+[
+  {
+    "arquivo": "amb_base.m4a",
+    "duracao_s": 12.0,
+    "laco": true,
+    "pico_dbfs": -11.7,
+    "rms_dbfs": -24.0,
+    "bytes": 99722,
+    "origem": "original"
+  },
+  {
+    "arquivo": "amb_life_support.m4a",
+    "duracao_s": 8.0,
+    "laco": true,
+    "pico_dbfs": -8.3,
+    "rms_dbfs": -24.0,
+    "bytes": 66665,
+    "origem": "original"
+  },
+  {
+    "arquivo": "amb_energy.m4a",
+    "duracao_s": 8.0,
+    "laco": true,
+    "pico_dbfs": -9.4,
+    "rms_dbfs": -24.0,
+    "bytes": 67243,
+    "origem": "original"
+  },
+  {
+    "arquivo": "amb_biohabitat.m4a",
+    "duracao_s": 8.0,
+    "laco": true,
+    "pico_dbfs": -8.0,
+    "rms_dbfs": -29.0,
+    "bytes": 66983,
+    "origem": "original"
+  },
+  {
+    "arquivo": "amb_comms.m4a",
+    "duracao_s": 8.0,
+    "laco": true,
+    "pico_dbfs": -8.0,
+    "rms_dbfs": -33.2,
+    "bytes": 67246,
+    "origem": "original"
+  },
+  {
+    "arquivo": "amb_contamination.m4a",
+    "duracao_s": 6.0,
+    "laco": true,
+    "pico_dbfs": -11.0,
+    "rms_dbfs": -25.0,
+    "bytes": 50308,
+    "origem": "original"
+  },
+  {
+    "arquivo": "radar_loop.m4a",
+    "duracao_s": 2.0,
+    "laco": true,
+    "pico_dbfs": -9.0,
+    "rms_dbfs": -22.9,
+    "bytes": 17573,
+    "origem": "original"
+  },
+  {
+    "arquivo": "shield_hum.m4a",
+    "duracao_s": 4.0,
+    "laco": true,
+    "pico_dbfs": -16.4,
+    "rms_dbfs": -25.0,
+    "bytes": 33983,
+    "origem": "original"
+  },
+  {
+    "arquivo": "storm_wind.m4a",
+    "duracao_s": 20.0,
+    "laco": true,
+    "pico_dbfs": -8.0,
+    "rms_dbfs": -24.5,
+    "bytes": 165531,
+    "origem": {
+      "arquivo": "5_tempestade_impacto_escudo/wind1/wind1.wav",
+      "titulo": "wind1",
+      "autor": "Luke.RUSTLTD",
+      "pagina": "https://opengameart.org/content/wind1",
+      "licenca": "CC0 1.0"
+    }
+  },
+  {
+    "arquivo": "precursor_wave.m4a",
+    "duracao_s": 3.2,
+    "laco": false,
+    "pico_dbfs": -5.0,
+    "rms_dbfs": -25.3,
+    "bytes": 27151,
+    "origem": "original"
+  },
+  {
+    "arquivo": "power_down.m4a",
+    "duracao_s": 2.6,
+    "laco": false,
+    "pico_dbfs": -6.0,
+    "rms_dbfs": -22.4,
+    "bytes": 18985,
+    "origem": "original"
+  },
+  {
+    "arquivo": "reboot_partial.m4a",
+    "duracao_s": 1.9,
+    "laco": false,
+    "pico_dbfs": -8.0,
+    "rms_dbfs": -18.5,
+    "bytes": 16584,
+    "origem": "original"
+  },
+  {
+    "arquivo": "quarantine_seal.m4a",
+    "duracao_s": 2.4,
+    "laco": false,
+    "pico_dbfs": -7.0,
+    "rms_dbfs": -27.4,
+    "bytes": 20694,
+    "origem": "original"
+  },
+  {
+    "arquivo": "storm_approach.m4a",
+    "duracao_s": 6.0,
+    "laco": false,
+    "pico_dbfs": -6.0,
+    "rms_dbfs": -24.2,
+    "bytes": 51447,
+    "origem": {
+      "arquivo": "5_tempestade_impacto_escudo/wind1/wind1.wav",
+      "titulo": "wind1",
+      "autor": "Luke.RUSTLTD",
+      "pagina": "https://opengameart.org/content/wind1",
+      "licenca": "CC0 1.0"
+    }
+  },
+  {
+    "arquivo": "impact_external.m4a",
+    "duracao_s": 4.6,
+    "laco": false,
+    "pico_dbfs": -4.0,
+    "rms_dbfs": -28.3,
+    "bytes": 35428,
+    "origem": {
+      "arquivo": "5_tempestade_impacto_escudo/muffled-distant-explosion/nenadsimic__muffled_distant_explosion.ogg",
+      "titulo": "Muffled Distant Explosion",
+      "autor": "NenadSimic",
+      "pagina": "https://opengameart.org/content/muffled-distant-explosion",
+      "licenca": "CC0 1.0"
+    }
+  },
+  {
+    "arquivo": "shield_charge.m4a",
+    "duracao_s": 1.72,
+    "laco": false,
+    "pico_dbfs": -6.0,
+    "rms_dbfs": -19.6,
+    "bytes": 10930,
+    "origem": {
+      "arquivo": "5_tempestade_impacto_escudo/space-ship-shield-sounds/space_shield_sounds_-_4.wav",
+      "titulo": "Space Ship Shield Sounds (arquivo 4)",
+      "autor": "bart",
+      "pagina": "https://opengameart.org/content/space-ship-shield-sounds",
+      "licenca": "CC0 1.0"
+    }
+  },
+  {
+    "arquivo": "electric_fail.m4a",
+    "duracao_s": 1.191,
+    "laco": false,
+    "pico_dbfs": -9.0,
+    "rms_dbfs": -32.9,
+    "bytes": 10108,
+    "origem": {
+      "arquivo": "2_alarmes_falhas_eletricas/electric-buzz/buzz.ogg",
+      "titulo": "Electric Buzz",
+      "autor": "themightyglider",
+      "pagina": "https://opengameart.org/content/electric-buzz",
+      "licenca": "CC0 1.0"
+    }
+  }
+]

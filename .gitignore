@@ -1,0 +1,33 @@
+# Dependências e artefatos de build
+node_modules/
+dist/
+coverage/
+
+# Configuração local e credenciais
+.env
+.env.*
+!.env.example
+.firebaserc
+!.firebaserc.example
+
+# Firebase local
+.firebase/
+firebase-debug.log
+database-debug.log
+ui-debug.log
+
+# Saídas temporárias, ensaios e arquivos internos
+tmp/
+output/
+audit-*.mjs
+debug-*.mjs
+final-audit.mjs
+*.log
+
+# Sistema e editores
+.DS_Store
+.idea/
+.vscode/
+*.swp
+*.swo
+~$*

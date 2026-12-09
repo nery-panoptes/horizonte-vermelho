@@ -1,0 +1,54 @@
+name: Verificação do projeto
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  verificar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+
+    steps:
+      - name: Baixar o código
+        uses: actions/checkout@v4
+
+      - name: Configurar pnpm
+        uses: pnpm/action-setup@v4
+        with:
+          version: 10.0.0
+
+      - name: Configurar Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: pnpm
+
+      - name: Configurar Java para o emulador Firebase
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: 21
+
+      - name: Instalar dependências
+        run: pnpm install --frozen-lockfile
+
+      - name: Validar o banco de questões
+        run: pnpm validate:questions
+
+      - name: Verificar os tipos
+        run: pnpm typecheck
+
+      - name: Executar os testes
+        run: pnpm test
+
+      - name: Gerar o build local
+        run: pnpm build
+
+      - name: Testar as regras do Realtime Database
+        run: pnpm test:emulator

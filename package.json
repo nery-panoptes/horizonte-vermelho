@@ -1,0 +1,39 @@
+{
+  "name": "horizonte-vermelho",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 0.0.0.0",
+    "build": "tsc --noEmit && vite build",
+    "build:firebase": "VITE_DATA_MODE=firebase npm run build",
+    "preview": "vite preview --host 0.0.0.0",
+    "preflight:firebase": "node --env-file-if-exists=.env ferramentas/verificar_prontidao_firebase.mjs",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "test:emulator": "firebase emulators:exec --only database --project demo-horizonte-vermelho --config firebase.emulator.json \"vitest run --config vitest.emulator.config.ts\"",
+    "rules:generate": "WRITE_DATABASE_RULES=1 vitest run tests/databaseRules.test.ts",
+    "validate:questions": "node ferramentas/gerar_banco_questoes.mjs"
+  },
+  "dependencies": {
+    "firebase": "^12.0.0",
+    "qrcode": "^1.5.4",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "devDependencies": {
+    "@firebase/rules-unit-testing": "^5.0.2",
+    "@types/node": "^24.0.0",
+    "@types/qrcode": "^1.5.5",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "@vitejs/plugin-react": "^5.0.0",
+    "firebase-tools": "^15.38.1",
+    "puppeteer": "^26.1.0",
+    "typescript": "^5.9.0",
+    "vite": "^7.0.0",
+    "vitest": "^4.0.0"
+  },
+  "packageManager": "pnpm@10.0.0"
+}
