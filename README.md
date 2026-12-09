@@ -1,14 +1,43 @@
 <p align="center">
-  <img src="public/brand/horizonte-vermelho-emblema-oficial.png" width="220" alt="Emblema oficial da Missão Horizonte Vermelho">
+  <img src="public/brand/horizonte-vermelho-emblema-oficial.png" width="180" alt="Emblema oficial da Missão Horizonte Vermelho">
 </p>
 
 <h1 align="center">Horizonte Vermelho</h1>
 
 <p align="center">
-  Oficina-jogo colaborativa de sequências, progressão aritmética e progressão geométrica ambientada em uma base marciana.
+  <strong>Uma oficina-jogo colaborativa de sequências, PA e PG em uma base marciana.</strong>
+</p>
+
+<p align="center">
+  <a href="https://horizonte-vermelho-grupo-9.web.app"><strong>▶ Abrir a oficina</strong></a>
+  &nbsp;·&nbsp;
+  <a href="https://github.com/nery-panoptes/horizonte-vermelho/actions">Verificações</a>
+  &nbsp;·&nbsp;
+  <a href="docs/CONFIGURACAO_FIREBASE.md">Configuração</a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/nery-panoptes/horizonte-vermelho/actions/workflows/ci.yml"><img src="https://github.com/nery-panoptes/horizonte-vermelho/actions/workflows/ci.yml/badge.svg" alt="Status da verificação do projeto"></a>
+  <img src="https://img.shields.io/badge/React-19-61DAFB?logo=react&logoColor=111827" alt="React 19">
+  <img src="https://img.shields.io/badge/TypeScript-5-3178C6?logo=typescript&logoColor=white" alt="TypeScript 5">
+  <img src="https://img.shields.io/badge/Firebase-Realtime%20Database-FFCA28?logo=firebase&logoColor=111827" alt="Firebase Realtime Database">
 </p>
 
 > **Estado do projeto:** versão candidata à apresentação acadêmica. O código está funcional e testado, mas qualquer publicação de produção continua sendo manual até a conclusão da apresentação e do ensaio físico final.
+
+<p align="center">
+  <a href="https://horizonte-vermelho-grupo-9.web.app">
+    <img src="docs/assets/readme/mapa-base.png" alt="Mapa vivo da Base Horizonte durante a primeira missão">
+  </a>
+</p>
+
+<p align="center"><sub>Mapa vivo da Base Horizonte: quatro setores, tripulação, recursos e acontecimentos sincronizados.</sub></p>
+
+## Acessar a oficina
+
+[**Abrir o Horizonte Vermelho no navegador**](https://horizonte-vermelho-grupo-9.web.app)
+
+A aplicação pública é a experiência apresentada na TV e nos celulares. Para uma aplicação presencial completa, utilize uma tela para a Estação, um celular para o Controle administrativo e um celular por setor. Os QR Codes gerados pela própria sessão conectam os dispositivos.
 
 ## Sobre o projeto
 
@@ -21,7 +50,30 @@ O sistema sincroniza experiências diferentes:
 - **Terminais dos setores:** cadastro, questões, eventos e votação;
 - **Modo local:** ensaios e diagnóstico em um único navegador.
 
-Aplicação pública atual: [horizonte-vermelho-grupo-9.web.app](https://horizonte-vermelho-grupo-9.web.app)
+## Experiência visual
+
+O mapa é a máquina principal da oficina: ele reúne o estado dos setores, a movimentação da tripulação, os alertas, os eventos narrativos e as consequências das decisões dos grupos.
+
+<p align="center">
+  <img src="docs/assets/readme/contato-phi.png" alt="Primeiro contato com Phi exibido no mapa da Estação">
+</p>
+
+<p align="center"><sub>O primeiro contato com Phi interrompe a missão, congela o tempo e coloca Comunicação e Navegação no centro da decisão.</sub></p>
+
+<table>
+  <tr>
+    <th width="34%">Terminal do setor</th>
+    <th width="66%">Desfecho da missão</th>
+  </tr>
+  <tr>
+    <td align="center" valign="top"><img src="docs/assets/readme/terminal-setor.png" width="310" alt="Terminal móvel do setor Suporte à Vida"></td>
+    <td align="center" valign="top"><img src="docs/assets/readme/desfecho-sucesso.png" alt="Escudo Hélios resistindo ao impacto da tempestade solar"></td>
+  </tr>
+  <tr>
+    <td>Um celular por setor concentra cadastro, identidade da liderança, questões, votação e alertas.</td>
+    <td>A oficina termina com uma sequência audiovisual de vitória ou fracasso construída a partir do desempenho coletivo.</td>
+  </tr>
+</table>
 
 ## Decisões pedagógicas
 
@@ -70,7 +122,7 @@ Não existe um servidor de aplicação tradicional separado. A lógica de domín
 ## Instalação
 
 ```bash
-git clone https://github.com/SEU_USUARIO/horizonte-vermelho.git
+git clone https://github.com/nery-panoptes/horizonte-vermelho.git
 cd horizonte-vermelho
 pnpm install --frozen-lockfile
 cp .env.example .env.local
