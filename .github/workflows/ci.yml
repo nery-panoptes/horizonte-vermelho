@@ -38,6 +38,9 @@ jobs:
       - name: Instalar dependências
         run: pnpm install --frozen-lockfile
 
+      - name: Preparar caminho compatível com as ferramentas locais
+        run: ln -s "$GITHUB_WORKSPACE" "$GITHUB_WORKSPACE/../02_CODIGO_JOGO"
+
       - name: Validar o banco de questões
         run: pnpm validate:questions
 
