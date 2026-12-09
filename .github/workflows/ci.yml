@@ -39,7 +39,9 @@ jobs:
         run: pnpm install --frozen-lockfile
 
       - name: Preparar caminho compatível com as ferramentas locais
-        run: ln -s "$GITHUB_WORKSPACE" "$GITHUB_WORKSPACE/../02_CODIGO_JOGO"
+        run: |
+          ln -s "$GITHUB_WORKSPACE" "$GITHUB_WORKSPACE/../02_CODIGO_JOGO"
+          mkdir -p "$GITHUB_WORKSPACE/../07_TESTES_E_ENSAIOS"
 
       - name: Validar o banco de questões
         run: pnpm validate:questions
