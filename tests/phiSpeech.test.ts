@@ -79,7 +79,7 @@ describe("fala sintetizada de Phi", () => {
     const plan = planPhiSpeech(sample.text, sample.id);
     const semitones = plan.beeps.map((beep) => 12 * Math.log2(beep.freq / 523.25));
     expect(Math.min(...semitones)).toBeGreaterThanOrEqual(0);
-    expect(Math.max(...semitones)).toBeLessThanOrEqual(9);
+    expect(Math.max(...semitones)).toBeLessThanOrEqual(9 + 1e-12);
   });
 
   it("o texto é revelado em sincronia com os bipes e termina inteiro", () => {

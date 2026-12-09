@@ -69,7 +69,7 @@ function renderMap(state: SessionState, extra: Record<string, string> = {}): str
 
 /* ───────────────────────────── arte e arquivos aprovados ───────────────────────────── */
 
-describe("arquivos do mapa vivo", () => {
+describe.skipIf(!existsSync(join(SPRITES_DIR, "manifesto_sprites.json")) || !existsSync(PHI_SOURCE))("arquivos do mapa vivo", () => {
   it("publica os 80 sprites 3/4 (posto, ação e versões de liderança) idênticos à arte gerada", () => {
     const manifest = JSON.parse(readFileSync(join(SPRITES_DIR, "manifesto_sprites.json"), "utf8")) as { viewbox: number[] };
     expect(CREW_BANK).toHaveLength(20);

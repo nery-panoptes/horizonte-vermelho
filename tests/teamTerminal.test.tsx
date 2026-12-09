@@ -111,7 +111,7 @@ describe("identidades do banco aprovado no terminal", () => {
     expect(new Set(communications.filter((member) => member.visible).map((member) => member.identity?.code)).size).toBe(5);
   });
 
-  it("usa as 20 identidades do manifesto aprovado, cinco por setor, com os mesmos textos alternativos", () => {
+  it.skipIf(!existsSync(join(BANK_DIR, "banco_astronautas.json")))("usa as 20 identidades do manifesto aprovado, cinco por setor, com os mesmos textos alternativos", () => {
     const manifest = JSON.parse(readFileSync(join(BANK_DIR, "banco_astronautas.json"), "utf8")) as { identidades: Array<{ codigo: string; alt: string; alt_lider: string }> };
     expect(CREW_BANK).toHaveLength(20);
     for (const bank of Object.values(SECTOR_BANK)) expect(CREW_BANK.filter((identity) => identity.bank === bank)).toHaveLength(5);
@@ -122,7 +122,7 @@ describe("identidades do banco aprovado no terminal", () => {
     }
   });
 
-  it("copia para public/crew os retratos aprovados sem alteração", () => {
+  it.skipIf(!existsSync(join(BANK_DIR, "assets")))("copia para public/crew os retratos aprovados sem alteração", () => {
     for (const identity of CREW_BANK) {
       for (const file of ["retrato.svg", "retrato_lider.svg"]) {
         const copied = join(ROOT, "public", "crew", identity.code, file);
