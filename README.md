@@ -146,3 +146,7 @@ Não publique chaves privadas, tokens, arquivos `.env` ou contas de serviço. Pa
 ## Licença
 
 Nenhuma licença de reutilização foi concedida até o momento. O código pode ser consultado no repositório público, mas permanece protegido pelos direitos de seus autores até que a equipe escolha formalmente uma licença.
+
+## Agradecimentos
+
+José Nery agradece especialmente aos colegas de oficina **Lucas Oliveira** e **Isis Rocha**. A participação dos dois na construção pedagógica, na revisão matemática, na mediação e na apresentação foi essencial para transformar a ideia da Base Horizonte em uma oficina completa e verdadeiramente coletiva.
