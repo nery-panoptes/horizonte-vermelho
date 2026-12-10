@@ -33,6 +33,33 @@
 
 <p align="center"><sub>Mapa vivo da Base Horizonte: quatro setores, tripulação, recursos e acontecimentos sincronizados.</sub></p>
 
+## A missão começa em 2167
+
+> **Marte já não é apenas um destino. É o novo lar da tripulação da Missão Horizonte Vermelho.**
+
+Há quatro anos, astronautas deixaram a Terra para construir a **Base Horizonte**, uma colônia preparada para resistir ao ambiente marciano. A comunidade cresceu, os setores se especializaram e cada integrante aprendeu a manter uma parte essencial da base em funcionamento.
+
+Todos sabiam que uma grande tempestade solar se aproximava. O **Escudo Hélios** havia sido projetado justamente para esse momento, e os cálculos indicavam que ainda havia tempo suficiente para concluir os preparativos.
+
+Até que a onda precursora chegou antes do previsto.
+
+A energia oscila. Os alarmes despertam. Sistemas vitais deixam de responder, o radar perde precisão e o Escudo Hélios permanece inativo. Na superfície de Marte, não existe equipe de resgate a caminho: a sobrevivência da base depende das pessoas que já estão dentro dela.
+
+É nesse momento que a sala de aula se transforma em centro de comando. Depois de uma breve preparação matemática, os participantes recebem suas credenciais, assumem identidades de astronautas e são distribuídos entre quatro setores:
+
+- **Suporte à Vida**, responsável pelo oxigênio e pela segurança da tripulação;
+- **Energia**, responsável pelo núcleo e pela alimentação dos sistemas;
+- **Biohabitat**, responsável pelos cultivos e pelo equilíbrio ambiental;
+- **Comunicação e Navegação**, responsável pelo radar, pelas transmissões e pelo contato externo.
+
+Cada setor recebe informações e problemas próprios. Para recuperar a base, as equipes precisam reconhecer padrões, interpretar sequências e aplicar progressões aritméticas e geométricas. Os cálculos acontecem no papel; as decisões são registradas nos terminais; e cada resposta altera o mapa vivo exibido na Estação.
+
+Quando os primeiros sistemas começam a voltar, o radar detecta algo que não deveria estar ali: uma nave desconhecida e uma transmissão fragmentada, assinada apenas como **Phi**. A partir desse contato, a missão deixa de ser apenas uma corrida contra a tempestade. A tripulação precisa interpretar a mensagem, compartilhar descobertas e decidir em quem confiar.
+
+Não existe herói solitário na Base Horizonte. O escudo só poderá ser reativado se os quatro setores cooperarem antes que a tempestade alcance Marte. O resultado da oficina nasce das respostas, das escolhas e da capacidade de transformar matemática em ação coletiva.
+
+**A contagem regressiva começou. A Base Horizonte está nas mãos da tripulação.**
+
 ## Acessar a oficina
 
 [**Abrir o Horizonte Vermelho no navegador**](https://horizonte-vermelho-grupo-9.web.app)
